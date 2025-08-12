@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "context-optimizer": {
+      "command": "node",
+      "args": ["src/index.js"],
+      "cwd": "C:/Users/david/Desktop/Context-Optimizer MCP"
+    }
+  }
+}
